@@ -1,0 +1,345 @@
+{
+  "theme": "light",
+  "screens": [
+    {
+      "page": "splash",
+      "group": "onboarding",
+      "lang": "bn",
+      "file": "bn/01-splash.png",
+      "name": {
+        "bn": "স্প্ল্যাশ ও পরিচিতি",
+        "en": "Splash & intro"
+      }
+    },
+    {
+      "page": "login",
+      "group": "onboarding",
+      "lang": "bn",
+      "file": "bn/02-login.png",
+      "name": {
+        "bn": "সাইন ইন",
+        "en": "Sign in"
+      }
+    },
+    {
+      "page": "otp",
+      "group": "onboarding",
+      "lang": "bn",
+      "file": "bn/03-otp.png",
+      "name": {
+        "bn": "ওটিপি যাচাই",
+        "en": "OTP verification"
+      }
+    },
+    {
+      "page": "home",
+      "group": "core",
+      "lang": "bn",
+      "file": "bn/04-home.png",
+      "name": {
+        "bn": "হোম / ব্যালেন্স",
+        "en": "Home / balance"
+      }
+    },
+    {
+      "page": "usage",
+      "group": "core",
+      "lang": "bn",
+      "file": "bn/05-usage.png",
+      "name": {
+        "bn": "ব্যবহারের চার্ট",
+        "en": "Usage analytics"
+      }
+    },
+    {
+      "page": "forecast",
+      "group": "core",
+      "lang": "bn",
+      "file": "bn/06-forecast.png",
+      "name": {
+        "bn": "এআই পূর্বাভাস",
+        "en": "AI forecast"
+      }
+    },
+    {
+      "page": "recharge",
+      "group": "money",
+      "lang": "bn",
+      "file": "bn/07-recharge.png",
+      "name": {
+        "bn": "রিচার্জ",
+        "en": "Recharge"
+      }
+    },
+    {
+      "page": "success",
+      "group": "money",
+      "lang": "bn",
+      "file": "bn/08-success.png",
+      "name": {
+        "bn": "রিচার্জ সফল",
+        "en": "Recharge success"
+      }
+    },
+    {
+      "page": "history",
+      "group": "money",
+      "lang": "bn",
+      "file": "bn/09-history.png",
+      "name": {
+        "bn": "লেনদেনের ইতিহাস",
+        "en": "Transaction history"
+      }
+    },
+    {
+      "page": "alerts",
+      "group": "alerts",
+      "lang": "bn",
+      "file": "bn/10-alerts.png",
+      "name": {
+        "bn": "ব্যালেন্স অ্যালার্ট",
+        "en": "Balance alerts"
+      }
+    },
+    {
+      "page": "meters",
+      "group": "alerts",
+      "lang": "bn",
+      "file": "bn/11-meters.png",
+      "name": {
+        "bn": "আমার মিটার",
+        "en": "My meters"
+      }
+    },
+    {
+      "page": "addMeter",
+      "group": "alerts",
+      "lang": "bn",
+      "file": "bn/12-addMeter.png",
+      "name": {
+        "bn": "মিটার যোগ",
+        "en": "Add a meter"
+      }
+    },
+    {
+      "page": "notifications",
+      "group": "alerts",
+      "lang": "bn",
+      "file": "bn/13-notifications.png",
+      "name": {
+        "bn": "নোটিফিকেশন",
+        "en": "Notifications"
+      }
+    },
+    {
+      "page": "profile",
+      "group": "account",
+      "lang": "bn",
+      "file": "bn/14-profile.png",
+      "name": {
+        "bn": "প্রোফাইল",
+        "en": "Profile"
+      }
+    },
+    {
+      "page": "settings",
+      "group": "account",
+      "lang": "bn",
+      "file": "bn/15-settings.png",
+      "name": {
+        "bn": "সেটিংস",
+        "en": "Settings"
+      }
+    },
+    {
+      "page": "help",
+      "group": "account",
+      "lang": "bn",
+      "file": "bn/16-help.png",
+      "name": {
+        "bn": "সাহায্য ও সাপোর্ট",
+        "en": "Help & support"
+      }
+    },
+    {
+      "page": "about",
+      "group": "account",
+      "lang": "bn",
+      "file": "bn/17-about.png",
+      "name": {
+        "bn": "অ্যাপ সম্পর্কে",
+        "en": "About & privacy"
+      }
+    },
+    {
+      "page": "splash",
+      "group": "onboarding",
+      "lang": "en",
+      "file": "en/01-splash.png",
+      "name": {
+        "bn": "স্প্ল্যাশ ও পরিচিতি",
+        "en": "Splash & intro"
+      }
+    },
+    {
+      "page": "login",
+      "group": "onboarding",
+      "lang": "en",
+      "file": "en/02-login.png",
+      "name": {
+        "bn": "সাইন ইন",
+        "en": "Sign in"
+      }
+    },
+    {
+      "page": "otp",
+      "group": "onboarding",
+      "lang": "en",
+      "file": "en/03-otp.png",
+      "name": {
+        "bn": "ওটিপি যাচাই",
+        "en": "OTP verification"
+      }
+    },
+    {
+      "page": "home",
+      "group": "core",
+      "lang": "en",
+      "file": "en/04-home.png",
+      "name": {
+        "bn": "হোম / ব্যালেন্স",
+        "en": "Home / balance"
+      }
+    },
+    {
+      "page": "usage",
+      "group": "core",
+      "lang": "en",
+      "file": "en/05-usage.png",
+      "name": {
+        "bn": "ব্যবহারের চার্ট",
+        "en": "Usage analytics"
+      }
+    },
+    {
+      "page": "forecast",
+      "group": "core",
+      "lang": "en",
+      "file": "en/06-forecast.png",
+      "name": {
+        "bn": "এআই পূর্বাভাস",
+        "en": "AI forecast"
+      }
+    },
+    {
+      "page": "recharge",
+      "group": "money",
+      "lang": "en",
+      "file": "en/07-recharge.png",
+      "name": {
+        "bn": "রিচার্জ",
+        "en": "Recharge"
+      }
+    },
+    {
+      "page": "success",
+      "group": "money",
+      "lang": "en",
+      "file": "en/08-success.png",
+      "name": {
+        "bn": "রিচার্জ সফল",
+        "en": "Recharge success"
+      }
+    },
+    {
+      "page": "history",
+      "group": "money",
+      "lang": "en",
+      "file": "en/09-history.png",
+      "name": {
+        "bn": "লেনদেনের ইতিহাস",
+        "en": "Transaction history"
+      }
+    },
+    {
+      "page": "alerts",
+      "group": "alerts",
+      "lang": "en",
+      "file": "en/10-alerts.png",
+      "name": {
+        "bn": "ব্যালেন্স অ্যালার্ট",
+        "en": "Balance alerts"
+      }
+    },
+    {
+      "page": "meters",
+      "group": "alerts",
+      "lang": "en",
+      "file": "en/11-meters.png",
+      "name": {
+        "bn": "আমার মিটার",
+        "en": "My meters"
+      }
+    },
+    {
+      "page": "addMeter",
+      "group": "alerts",
+      "lang": "en",
+      "file": "en/12-addMeter.png",
+      "name": {
+        "bn": "মিটার যোগ",
+        "en": "Add a meter"
+      }
+    },
+    {
+      "page": "notifications",
+      "group": "alerts",
+      "lang": "en",
+      "file": "en/13-notifications.png",
+      "name": {
+        "bn": "নোটিফিকেশন",
+        "en": "Notifications"
+      }
+    },
+    {
+      "page": "profile",
+      "group": "account",
+      "lang": "en",
+      "file": "en/14-profile.png",
+      "name": {
+        "bn": "প্রোফাইল",
+        "en": "Profile"
+      }
+    },
+    {
+      "page": "settings",
+      "group": "account",
+      "lang": "en",
+      "file": "en/15-settings.png",
+      "name": {
+        "bn": "সেটিংস",
+        "en": "Settings"
+      }
+    },
+    {
+      "page": "help",
+      "group": "account",
+      "lang": "en",
+      "file": "en/16-help.png",
+      "name": {
+        "bn": "সাহায্য ও সাপোর্ট",
+        "en": "Help & support"
+      }
+    },
+    {
+      "page": "about",
+      "group": "account",
+      "lang": "en",
+      "file": "en/17-about.png",
+      "name": {
+        "bn": "অ্যাপ সম্পর্কে",
+        "en": "About & privacy"
+      }
+    }
+  ]
+}

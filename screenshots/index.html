@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>PrepaidPro — all screens</title>
+<style>
+  @font-face{font-family:'Inter';font-style:normal;font-weight:400;font-display:block;src:url('../assets/fonts/inter-latin-400-normal.woff2') format('woff2')}
+  @font-face{font-family:'Inter';font-style:normal;font-weight:600;font-display:block;src:url('../assets/fonts/inter-latin-600-normal.woff2') format('woff2')}
+  @font-face{font-family:'Inter';font-style:normal;font-weight:700;font-display:block;src:url('../assets/fonts/inter-latin-700-normal.woff2') format('woff2')}
+  @font-face{font-family:'Hind Siliguri';font-style:normal;font-weight:400;font-display:block;src:url('../assets/fonts/hind-siliguri-bengali-400-normal.woff2') format('woff2')}
+  @font-face{font-family:'Hind Siliguri';font-style:normal;font-weight:600;font-display:block;src:url('../assets/fonts/hind-siliguri-bengali-600-normal.woff2') format('woff2')}
+  @font-face{font-family:'Hind Siliguri';font-style:normal;font-weight:700;font-display:block;src:url('../assets/fonts/hind-siliguri-bengali-700-normal.woff2') format('woff2')}
+  :root{--bg:#07120E;--panel:#0F1D18;--line:#1C332B;--ink:#F2F8F5;--ink2:#A5B8B0;--brand:#18C68A}
+  *{box-sizing:border-box}
+  body{margin:0;background:
+      radial-gradient(900px 520px at 8% -8%,#12352A 0,transparent 60%),
+      radial-gradient(800px 500px at 100% 0%,#0E2C32 0,transparent 55%),var(--bg);
+    color:var(--ink);font:15px/1.5 'Inter','Hind Siliguri',system-ui,-apple-system,'Segoe UI',sans-serif;padding:34px 22px 60px}
+  header{max-width:1180px;margin:0 auto 26px}
+  .brand{display:flex;align-items:center;gap:12px}
+  .logo{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:linear-gradient(160deg,#1DD396,#0A6B47);
+    box-shadow:0 14px 26px -14px rgba(24,198,138,.9)}
+  h1{font-size:26px;margin:0;letter-spacing:-.02em}
+  .sub{color:var(--ink2);font-size:13.5px;margin-top:2px}
+  .meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+  .badge{font-size:12px;padding:7px 12px;border-radius:99px;border:1px solid var(--line);background:rgba(255,255,255,.03);color:var(--ink2)}
+  .badge b{color:#DFF7EC;font-weight:600}
+  .tabs{display:inline-flex;gap:4px;padding:4px;border:1px solid var(--line);border-radius:14px;background:rgba(255,255,255,.03);margin-top:20px}
+  .tabs button{border:0;background:transparent;color:var(--ink2);font-family:inherit;font-size:13px;font-weight:600;line-height:1;padding:9px 18px;border-radius:10px;cursor:pointer}
+  .tabs button[aria-selected="true"]{background:var(--panel);color:var(--ink);box-shadow:0 1px 6px rgba(0,0,0,.45)}
+  main{max-width:1180px;margin:0 auto}
+  h3.group{font-size:13px;text-transform:uppercase;letter-spacing:.12em;color:#7E958C;margin:38px 0 14px;font-weight:600}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(216px,1fr));gap:22px}
+  .shot{margin:0}
+  .shot a{display:block;border-radius:26px;overflow:hidden;border:1px solid var(--line);background:#000;
+    box-shadow:0 22px 44px -26px rgba(0,0,0,.95);transition:transform .18s ease,box-shadow .18s ease}
+  .shot a:hover{transform:translateY(-4px);box-shadow:0 30px 54px -26px rgba(24,198,138,.45)}
+  .shot img{display:block;width:100%;height:auto}
+  figcaption{display:flex;align-items:center;gap:8px;font-size:12.5px;color:var(--ink2);margin-top:10px;padding-left:2px}
+  figcaption .n{font-variant-numeric:tabular-nums;font-weight:700;color:#4ADFAE;font-size:11px}
+  footer{max-width:1180px;margin:44px auto 0;color:#5F776E;font-size:12px;border-top:1px solid var(--line);padding-top:18px}
+  code{background:rgba(255,255,255,.05);padding:2px 6px;border-radius:6px;font-size:11.5px}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">
+    <div class="logo">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M13.6 2.8 5.8 13.6h5.1l-.9 7.6 8-11H12.6z"/></svg>
+    </div>
+    <div>
+      <h1>PrepaidPro — every screen</h1>
+      <div class="sub">DESCO &amp; NESCO prepaid meter companion · 34 screenshots · light theme</div>
+    </div>
+  </div>
+  <div class="meta">
+    <span class="badge"><b>17</b> unique screens</span>
+    <span class="badge"><b>2</b> languages</span>
+    <span class="badge">390 × 844 @3x · <b>1170 × 2532 px</b></span>
+    <span class="badge">click any screen to open full size</span>
+  </div>
+  <div class="tabs" role="tablist">
+    <button role="tab" aria-selected="true" data-lang-btn="bn">বাংলা</button>
+    <button role="tab" aria-selected="false" data-lang-btn="en">English</button>
+  </div>
+</header>
+<main>
+    <section class="lang" data-lang="bn" >
+      
+        <h3 class="group">অনবোর্ডিং</h3>
+        <div class="grid">
+        <figure class="shot">
+          <a href="bn/01-splash.png" target="_blank" rel="noopener">
+            <img src="bn/01-splash.png" alt="স্প্ল্যাশ ও পরিচিতি" loading="lazy" />
+          </a>
+          <figcaption><span class="n">01</span>স্প্ল্যাশ ও পরিচিতি</figcaption>
+        </figure>
+        <figure class="shot">
+          <a href="bn/02-login.png" target="_blank" rel="noopener">
+            <img src="bn/02-login.png" alt="সাইন ইন" loading="lazy" />
+          </a>
+          <figcaption><span class="n">02</span>সাইন ইন</figcaption>
+        </figure>
+        <figure class="shot">
+          <a href="bn/03-otp.png" target="_blank" rel="noopener">
+            <img src="bn/03-otp.png" alt="ওটিপি যাচাই" loading="lazy" />
+          </a>
+          <figcaption><span class="n">03</span>ওটিপি যাচাই</figcaption>
+        </figure></div>
+        <h3 class="group">মূল স্ক্রিন</h3>
+        <div class="grid">
+        <figure class="shot">
+          <a href="bn/04-home.png" target="_blank" rel="noopener">
+            <img src="bn/04-home.png" alt="হোম / ব্যালেন্স" loading="lazy" />
+          </a>
+          <figcaption><span class="n">01</span>হোম / ব্যালেন্স</figcaption>
+        </figure>
+        <figure class="shot">
+          <a href="bn/05-usage.png" target="_blank" rel="noopener">
+            <img src="bn/05-usage.png" alt="ব্যবহারের চার্ট" loading="lazy" />
+          </a>
+          <figcaption><span class="n">02</span>ব্যবহারের চার্ট</figcaption>
+        </figure>
+        <figure class="shot">
+          <a href="bn/06-forecast.png" target="_blank" rel="noopener">
+            <img src="bn/06-forecast.png" alt="এআই পূর্বাভাস" loading="lazy" />
+          </a>
+          <figcaption><span class="n">03</span>এআই পূর্বাভাস</figcaption>
+        </figure></div>
+        <h3 class="group">টাকা ও রিচার্জ</h3>
+        <div class="grid">
+        <figure class="shot">
+          <a href="bn/07-recharge.png" target="_blank" rel="noopener">
+            <img src="bn/07-recharge.png" alt="রিচার্জ" loading="lazy" />
+          </a>
+          <figcaption><span class="n">01</span>রিচার্জ</figcaption>
+        </figure>
+        <figure class="shot">
+          <a href="bn/08-success.png" target="_blank" rel="noopener">
+            <img src="bn/08-success.png" alt="রিচার্জ সফল" loading="lazy" />
+          </a>
+          <figcaption><span class="n">02</span>রিচার্জ সফল</figcaption>
+        </figure>
+        <figure class="shot">
+          <a href="bn/09-history.png" target="_blank" rel="noopener">
+            <img src="bn/09-history.png" alt="লেনদেনের ইতিহাস" loading="lazy" />
+          </a>
+          <figcaption><span class="n">03</span>লেনদেনের ইতিহাস</figcaption>
+        </figure></div>
+        <h3 class="group">অ্যালার্ট ও মিটার</h3>
+        <div class="grid">
+        <figure class="shot">
+          <a href="bn/10-alerts.png" target="_blank" rel="noopener">
+            <img src="bn/10-alerts.png" alt="ব্যালেন্স অ্যালার্ট" loading="lazy" />
+          </a>
+          <figcaption><span class="n">01</span>ব্যালেন্স অ্যালার্ট</figcaption>
+        </figure>
+        <figure class="shot">
+          <a href="bn/11-meters.png" target="_blank" rel="noopener">
+            <img src="bn/11-meters.png" alt="আমার মিটার" loading="lazy" />
+          </a>
+          <figcaption><span class="n">02</span>আমার মিটার</figcaption>
+        </figure>
+        <figure class="shot">
+          <a href="bn/12-addMeter.png" target="_blank" rel="noopener">
+            <img src="bn/12-addMeter.png" alt="মিটার যোগ" loading="lazy" />
+          </a>
+          <figcaption><span class="n">03</span>মিটার যোগ</figcaption>
+        </figure>
+        <figure class="shot">
+          <a href="bn/13-notifications.png" target="_blank" rel="noopener">
+            <img src="bn/13-notifications.png" alt="নোটিফিকেশন" loading="lazy" />
+          </a>
+          <figcaption><span class="n">04</span>নোটিফিকেশন</figcaption>
+        </figure></div>
+        <h3 class="group">অ্যাকাউন্ট</h3>
+        <div class="grid">
+        <figure class="shot">
+          <a href="bn/14-profile.png" target="_blank" rel="noopener">
+            <img src="bn/14-profile.png" alt="প্রোফাইল" loading="lazy" />
+          </a>
+          <figcaption><span class="n">01</span>প্রোফাইল</figcaption>
+        </figure>
+        <figure class="shot">
+          <a href="bn/15-settings.png" target="_blank" rel="noopener">
+            <img src="bn/15-settings.png" alt="সেটিংস" loading="lazy" />
+          </a>
+          <figcaption><span class="n">02</span>সেটিংস</figcaption>
+        </figure>
+        <figure class="shot">
+          <a href="bn/16-help.png" target="_blank" rel="noopener">
+            <img src="bn/16-help.png" alt="সাহায্য ও সাপোর্ট" loading="lazy" />
+          </a>
+          <figcaption><span class="n">03</span>সাহায্য ও সাপোর্ট</figcaption>
+        </figure>
+        <figure class="shot">
+          <a href="bn/17-about.png" target="_blank" rel="noopener">
+            <img src="bn/17-about.png" alt="অ্যাপ সম্পর্কে" loading="lazy" />
+          </a>
+          <figcaption><span class="n">04</span>অ্যাপ সম্পর্কে</figcaption>
+        </figure></div>
+    </section>
+    <section class="lang" data-lang="en" hidden>
+      
+        <h3 class="group">Onboarding</h3>
+        <div class="grid">
+        <figure class="shot">
+          <a href="en/01-splash.png" target="_blank" rel="noopener">
+            <img src="en/01-splash.png" alt="Splash & intro" loading="lazy" />
+          </a>
+          <figcaption><span class="n">01</span>Splash & intro</figcaption>
+        </figure>
+        <figure class="shot">
+          <a href="en/02-login.png" target="_blank" rel="noopener">
+            <img src="en/02-login.png" alt="Sign in" loading="lazy" />
+          </a>
+          <figcaption><span class="n">02</span>Sign in</figcaption>
+        </figure>
+        <figure class="shot">
+          <a href="en/03-otp.png" target="_blank" rel="noopener">
+            <img src="en/03-otp.png" alt="OTP verification" loading="lazy" />
+          </a>
+          <figcaption><span class="n">03</span>OTP verification</figcaption>
+        </figure></div>
+        <h3 class="group">Core screens</h3>
+        <div class="grid">
+        <figure class="shot">
+          <a href="en/04-home.png" target="_blank" rel="noopener">
+            <img src="en/04-home.png" alt="Home / balance" loading="lazy" />
+          </a>
+          <figcaption><span class="n">01</span>Home / balance</figcaption>
+        </figure>
+        <figure class="shot">
+          <a href="en/05-usage.png" target="_blank" rel="noopener">
+            <img src="en/05-usage.png" alt="Usage analytics" loading="lazy" />
+          </a>
+          <figcaption><span class="n">02</span>Usage analytics</figcaption>
+        </figure>
+        <figure class="shot">
+          <a href="en/06-forecast.png" target="_blank" rel="noopener">
+            <img src="en/06-forecast.png" alt="AI forecast" loading="lazy" />
+          </a>
+          <figcaption><span class="n">03</span>AI forecast</figcaption>
+        </figure></div>
+        <h3 class="group">Money & recharge</h3>
+        <div class="grid">
+        <figure class="shot">
+          <a href="en/07-recharge.png" target="_blank" rel="noopener">
+            <img src="en/07-recharge.png" alt="Recharge" loading="lazy" />
+          </a>
+          <figcaption><span class="n">01</span>Recharge</figcaption>
+        </figure>
+        <figure class="shot">
+          <a href="en/08-success.png" target="_blank" rel="noopener">
+            <img src="en/08-success.png" alt="Recharge success" loading="lazy" />
+          </a>
+          <figcaption><span class="n">02</span>Recharge success</figcaption>
+        </figure>
+        <figure class="shot">
+          <a href="en/09-history.png" target="_blank" rel="noopener">
+            <img src="en/09-history.png" alt="Transaction history" loading="lazy" />
+          </a>
+          <figcaption><span class="n">03</span>Transaction history</figcaption>
+        </figure></div>
+        <h3 class="group">Alerts & meters</h3>
+        <div class="grid">
+        <figure class="shot">
+          <a href="en/10-alerts.png" target="_blank" rel="noopener">
+            <img src="en/10-alerts.png" alt="Balance alerts" loading="lazy" />
+          </a>
+          <figcaption><span class="n">01</span>Balance alerts</figcaption>
+        </figure>
+        <figure class="shot">
+          <a href="en/11-meters.png" target="_blank" rel="noopener">
+            <img src="en/11-meters.png" alt="My meters" loading="lazy" />
+          </a>
+          <figcaption><span class="n">02</span>My meters</figcaption>
+        </figure>
+        <figure class="shot">
+          <a href="en/12-addMeter.png" target="_blank" rel="noopener">
+            <img src="en/12-addMeter.png" alt="Add a meter" loading="lazy" />
+          </a>
+          <figcaption><span class="n">03</span>Add a meter</figcaption>
+        </figure>
+        <figure class="shot">
+          <a href="en/13-notifications.png" target="_blank" rel="noopener">
+            <img src="en/13-notifications.png" alt="Notifications" loading="lazy" />
+          </a>
+          <figcaption><span class="n">04</span>Notifications</figcaption>
+        </figure></div>
+        <h3 class="group">Account</h3>
+        <div class="grid">
+        <figure class="shot">
+          <a href="en/14-profile.png" target="_blank" rel="noopener">
+            <img src="en/14-profile.png" alt="Profile" loading="lazy" />
+          </a>
+          <figcaption><span class="n">01</span>Profile</figcaption>
+        </figure>
+        <figure class="shot">
+          <a href="en/15-settings.png" target="_blank" rel="noopener">
+            <img src="en/15-settings.png" alt="Settings" loading="lazy" />
+          </a>
+          <figcaption><span class="n">02</span>Settings</figcaption>
+        </figure>
+        <figure class="shot">
+          <a href="en/16-help.png" target="_blank" rel="noopener">
+            <img src="en/16-help.png" alt="Help & support" loading="lazy" />
+          </a>
+          <figcaption><span class="n">03</span>Help & support</figcaption>
+        </figure>
+        <figure class="shot">
+          <a href="en/17-about.png" target="_blank" rel="noopener">
+            <img src="en/17-about.png" alt="About & privacy" loading="lazy" />
+          </a>
+          <figcaption><span class="n">04</span>About & privacy</figcaption>
+        </figure></div>
+    </section></main>
+<footer>
+  Regenerate with <code>node scripts/screenshot.mjs</code> · run the app with <code>node server.mjs</code> ·
+  screenshots live in <code>screenshots/bn</code> and <code>screenshots/en</code>.
+</footer>
+<script>
+  const tabs = [...document.querySelectorAll('[data-lang-btn]')];
+  tabs.forEach((btn) => btn.addEventListener('click', () => {
+    tabs.forEach((b) => b.setAttribute('aria-selected', String(b === btn)));
+    document.querySelectorAll('section.lang').forEach((s) => { s.hidden = s.dataset.lang !== btn.dataset.langBtn; });
+  }));
+</script>
+</body>
+</html>
